@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-11-30",
   "source": "google_scholar",
   "scholar_user_id": "-a2slUgAAAAJ",
-  "count": 71,
+  "count": 72,
   "items": [
     {
       "year": 2026,
@@ -12,7 +12,7 @@
       "tag": "Security",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:JQOojiI6XY0C",
       "citation_id": "-a2slUgAAAAJ:JQOojiI6XY0C",
-      "cited_by": 17
+      "cited_by": 19
     },
     {
       "year": 2026,
@@ -33,6 +33,26 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:ZfRJV9d4-WMC",
       "citation_id": "-a2slUgAAAAJ:ZfRJV9d4-WMC",
       "cited_by": 2
+    },
+    {
+      "year": 2026,
+      "title": "Machine learning-based prediction of progression from idiopathic cytopenia of undetermined significance to myeloid malignancies",
+      "authors": "H Park, JY Han, HS Park, Y Choi, JH Lee, JH Lee, KH Lee, YH Kim, ...",
+      "venue": "Scientific Reports 16 (1), 2813, 2026",
+      "tag": "AI",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:uLbwQdceFCQC",
+      "citation_id": "-a2slUgAAAAJ:uLbwQdceFCQC",
+      "cited_by": 1
+    },
+    {
+      "year": 2026,
+      "title": "LENS: localized updates facilitate patient-level unlearning in clinical large language models",
+      "authors": "M Kim, JY Han, YH Kim, S Park, TJ Jun",
+      "venue": "Scientific Reports, 2026",
+      "tag": "Clinical",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:j8SEvjWlNXcC",
+      "citation_id": "-a2slUgAAAAJ:j8SEvjWlNXcC",
+      "cited_by": 0
     },
     {
       "year": 2026,
@@ -115,16 +135,6 @@
       "cited_by": 0
     },
     {
-      "year": 2026,
-      "title": "Machine learning-based prediction of progression from idiopathic cytopenia of undetermined significance to myeloid malignancies",
-      "authors": "H Park, JY Han, HS Park, Y Choi, JH Lee, JH Lee, KH Lee, YH Kim, ...",
-      "venue": "Scientific Reports 16 (1), 2813, 2026",
-      "tag": "AI",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:uLbwQdceFCQC",
-      "citation_id": "-a2slUgAAAAJ:uLbwQdceFCQC",
-      "cited_by": 0
-    },
-    {
       "year": 2025,
       "title": "Vulnerability of large language models to prompt injection when providing medical advice",
       "authors": "RW Lee, TJ Jun, JM Lee, SI Cho, HJ Park, J Suh",
@@ -132,7 +142,7 @@
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:dQ2og3OwTAUC",
       "citation_id": "-a2slUgAAAAJ:dQ2og3OwTAUC",
-      "cited_by": 76
+      "cited_by": 83
     },
     {
       "year": 2025,
@@ -142,7 +152,7 @@
       "tag": "Clinical",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:LjlpjdlvIbIC",
       "citation_id": "-a2slUgAAAAJ:LjlpjdlvIbIC",
-      "cited_by": 64
+      "cited_by": 66
     },
     {
       "year": 2025,
@@ -182,7 +192,7 @@
       "tag": "Clinical",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:SdhP9T11ey4C",
       "citation_id": "-a2slUgAAAAJ:SdhP9T11ey4C",
-      "cited_by": 13
+      "cited_by": 14
     },
     {
       "year": 2025,
@@ -196,22 +206,22 @@
     },
     {
       "year": 2025,
-      "title": "Multimodal machine learning for 5-year mortality prediction after percutaneous coronary intervention",
-      "authors": "B Kim, J Suh, YH Kim, JM Ahn, TJ Jun",
-      "venue": "Scientific Reports 16 (1), 2887, 2025",
-      "tag": "AI",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:UHK10RUVsp4C",
-      "citation_id": "-a2slUgAAAAJ:UHK10RUVsp4C",
-      "cited_by": 5
-    },
-    {
-      "year": 2025,
       "title": "Leveraging BERT for embedding ICD codes from large scale cardiovascular EMR data to understand patient diagnostic patterns",
       "authors": "M Kim, Y Kim, HJ Kang, H Seo, H Choi, JY Han, G Kee, S Ko, HJ Jung, ...",
       "venue": "BMC Medical Informatics and Decision Making 25 (1), 300, 2025",
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:ye4kPcJQO24C",
       "citation_id": "-a2slUgAAAAJ:ye4kPcJQO24C",
+      "cited_by": 6
+    },
+    {
+      "year": 2025,
+      "title": "Multimodal machine learning for 5-year mortality prediction after percutaneous coronary intervention",
+      "authors": "B Kim, J Suh, YH Kim, JM Ahn, TJ Jun",
+      "venue": "Scientific Reports 16 (1), 2887, 2025",
+      "tag": "AI",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:UHK10RUVsp4C",
+      "citation_id": "-a2slUgAAAAJ:UHK10RUVsp4C",
       "cited_by": 5
     },
     {
@@ -282,7 +292,17 @@
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:Y5dfb0dijaUC",
       "citation_id": "-a2slUgAAAAJ:Y5dfb0dijaUC",
-      "cited_by": 107
+      "cited_by": 109
+    },
+    {
+      "year": 2024,
+      "title": "LDP-GAN: generative adversarial networks with local differential privacy for patient medical records synthesis",
+      "authors": "H Gwon, I Ahn, Y Kim, HJ Kang, H Seo, H Choi, HN Cho, M Kim, JY Han, ...",
+      "venue": "Computers in Biology and Medicine 168, 107738, 2024",
+      "tag": "Security",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:eJXPG6dFmWUC",
+      "citation_id": "-a2slUgAAAAJ:eJXPG6dFmWUC",
+      "cited_by": 31
     },
     {
       "year": 2024,
@@ -293,16 +313,6 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:VOx2b1Wkg3QC",
       "citation_id": "-a2slUgAAAAJ:VOx2b1Wkg3QC",
       "cited_by": 30
-    },
-    {
-      "year": 2024,
-      "title": "LDP-GAN: generative adversarial networks with local differential privacy for patient medical records synthesis",
-      "authors": "H Gwon, I Ahn, Y Kim, HJ Kang, H Seo, H Choi, HN Cho, M Kim, JY Han, ...",
-      "venue": "Computers in Biology and Medicine 168, 107738, 2024",
-      "tag": "Security",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:eJXPG6dFmWUC",
-      "citation_id": "-a2slUgAAAAJ:eJXPG6dFmWUC",
-      "cited_by": 29
     },
     {
       "year": 2024,
@@ -332,7 +342,7 @@
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:HE397vMXCloC",
       "citation_id": "-a2slUgAAAAJ:HE397vMXCloC",
-      "cited_by": 21
+      "cited_by": 22
     },
     {
       "year": 2024,
@@ -392,7 +402,7 @@
       "tag": "Other",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:eMMeJKvmdy0C",
       "citation_id": "-a2slUgAAAAJ:eMMeJKvmdy0C",
-      "cited_by": 2
+      "cited_by": 3
     },
     {
       "year": 2024,
@@ -542,7 +552,7 @@
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:08ZZubdj9fEC",
       "citation_id": "-a2slUgAAAAJ:08ZZubdj9fEC",
-      "cited_by": 22
+      "cited_by": 23
     },
     {
       "year": 2022,
@@ -652,7 +662,7 @@
       "tag": "Clinical",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:u9iWguZQMMsC",
       "citation_id": "-a2slUgAAAAJ:u9iWguZQMMsC",
-      "cited_by": 8
+      "cited_by": 9
     },
     {
       "year": 2020,
@@ -682,7 +692,7 @@
       "tag": "Other",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:vRqMK49ujn8C",
       "citation_id": "-a2slUgAAAAJ:vRqMK49ujn8C",
-      "cited_by": 49
+      "cited_by": 50
     },
     {
       "year": 2020,
