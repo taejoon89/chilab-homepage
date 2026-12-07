@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-07",
   "source": "google_scholar",
   "scholar_user_id": "-a2slUgAAAAJ",
   "count": 72,
@@ -12,7 +12,7 @@
       "tag": "Security",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:JQOojiI6XY0C",
       "citation_id": "-a2slUgAAAAJ:JQOojiI6XY0C",
-      "cited_by": 19
+      "cited_by": 21
     },
     {
       "year": 2026,
@@ -142,7 +142,7 @@
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:dQ2og3OwTAUC",
       "citation_id": "-a2slUgAAAAJ:dQ2og3OwTAUC",
-      "cited_by": 83
+      "cited_by": 85
     },
     {
       "year": 2025,
@@ -292,17 +292,7 @@
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:Y5dfb0dijaUC",
       "citation_id": "-a2slUgAAAAJ:Y5dfb0dijaUC",
-      "cited_by": 109
-    },
-    {
-      "year": 2024,
-      "title": "LDP-GAN: generative adversarial networks with local differential privacy for patient medical records synthesis",
-      "authors": "H Gwon, I Ahn, Y Kim, HJ Kang, H Seo, H Choi, HN Cho, M Kim, JY Han, ...",
-      "venue": "Computers in Biology and Medicine 168, 107738, 2024",
-      "tag": "Security",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:eJXPG6dFmWUC",
-      "citation_id": "-a2slUgAAAAJ:eJXPG6dFmWUC",
-      "cited_by": 31
+      "cited_by": 110
     },
     {
       "year": 2024,
@@ -312,17 +302,17 @@
       "tag": "Other",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:VOx2b1Wkg3QC",
       "citation_id": "-a2slUgAAAAJ:VOx2b1Wkg3QC",
-      "cited_by": 30
+      "cited_by": 32
     },
     {
       "year": 2024,
-      "title": "Explainable predictions of a machine learning model to forecast the postoperative length of stay for severe patients: machine learning model development and evaluation",
-      "authors": "HN Cho, I Ahn, H Gwon, HJ Kang, Y Kim, H Seo, H Choi, M Kim, J Han, ...",
-      "venue": "BMC Medical Informatics and Decision Making 24 (1), 350, 2024",
-      "tag": "AI",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:LPZeul_q3PIC",
-      "citation_id": "-a2slUgAAAAJ:LPZeul_q3PIC",
-      "cited_by": 22
+      "title": "LDP-GAN: generative adversarial networks with local differential privacy for patient medical records synthesis",
+      "authors": "H Gwon, I Ahn, Y Kim, HJ Kang, H Seo, H Choi, HN Cho, M Kim, JY Han, ...",
+      "venue": "Computers in Biology and Medicine 168, 107738, 2024",
+      "tag": "Security",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:eJXPG6dFmWUC",
+      "citation_id": "-a2slUgAAAAJ:eJXPG6dFmWUC",
+      "cited_by": 32
     },
     {
       "year": 2024,
@@ -332,6 +322,16 @@
       "tag": "Clinical",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:WA5NYHcadZ8C",
       "citation_id": "-a2slUgAAAAJ:WA5NYHcadZ8C",
+      "cited_by": 23
+    },
+    {
+      "year": 2024,
+      "title": "Explainable predictions of a machine learning model to forecast the postoperative length of stay for severe patients: machine learning model development and evaluation",
+      "authors": "HN Cho, I Ahn, H Gwon, HJ Kang, Y Kim, H Seo, H Choi, M Kim, J Han, ...",
+      "venue": "BMC Medical Informatics and Decision Making 24 (1), 350, 2024",
+      "tag": "AI",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:LPZeul_q3PIC",
+      "citation_id": "-a2slUgAAAAJ:LPZeul_q3PIC",
       "cited_by": 22
     },
     {
@@ -412,7 +412,7 @@
       "tag": "Other",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:BrmTIyaxlBUC",
       "citation_id": "-a2slUgAAAAJ:BrmTIyaxlBUC",
-      "cited_by": 2
+      "cited_by": 3
     },
     {
       "year": 2024,
