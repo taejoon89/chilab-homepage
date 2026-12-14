@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-14",
   "source": "google_scholar",
   "scholar_user_id": "-a2slUgAAAAJ",
-  "count": 72,
+  "count": 74,
   "items": [
     {
       "year": 2026,
@@ -52,6 +52,16 @@
       "tag": "Clinical",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:j8SEvjWlNXcC",
       "citation_id": "-a2slUgAAAAJ:j8SEvjWlNXcC",
+      "cited_by": 0
+    },
+    {
+      "year": 2026,
+      "title": "Synthetic patient data generation method and device utilizing local differential privacy-based generative adversarial network",
+      "authors": "YH Kim, TJ JUN, H Kang, Y Kim, H SEO, H Cho, M Kim, J HAN, G KEE, ...",
+      "venue": "US Patent App. 19/111,363, 2026",
+      "tag": "Security",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:uJ-U7cs_P_0C",
+      "citation_id": "-a2slUgAAAAJ:uJ-U7cs_P_0C",
       "cited_by": 0
     },
     {
@@ -135,6 +145,16 @@
       "cited_by": 0
     },
     {
+      "year": 2026,
+      "title": "Opportunity-Aware Selective Reranking for Efficient Biomedical Entity Linking",
+      "authors": "JY Han, M Kim, YH Kim, S Park, TJ Jun",
+      "venue": "Machine Learning for Health 2026, 2026",
+      "tag": "AI",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:fEOibwPWpKIC",
+      "citation_id": "-a2slUgAAAAJ:fEOibwPWpKIC",
+      "cited_by": 0
+    },
+    {
       "year": 2025,
       "title": "Vulnerability of large language models to prompt injection when providing medical advice",
       "authors": "RW Lee, TJ Jun, JM Lee, SI Cho, HJ Park, J Suh",
@@ -142,7 +162,7 @@
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:dQ2og3OwTAUC",
       "citation_id": "-a2slUgAAAAJ:dQ2og3OwTAUC",
-      "cited_by": 85
+      "cited_by": 87
     },
     {
       "year": 2025,
@@ -152,7 +172,7 @@
       "tag": "Clinical",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:LjlpjdlvIbIC",
       "citation_id": "-a2slUgAAAAJ:LjlpjdlvIbIC",
-      "cited_by": 66
+      "cited_by": 65
     },
     {
       "year": 2025,
@@ -172,7 +192,7 @@
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:dTyEYWd-f8wC",
       "citation_id": "-a2slUgAAAAJ:dTyEYWd-f8wC",
-      "cited_by": 17
+      "cited_by": 18
     },
     {
       "year": 2025,
@@ -206,6 +226,16 @@
     },
     {
       "year": 2025,
+      "title": "Multimodal machine learning for 5-year mortality prediction after percutaneous coronary intervention",
+      "authors": "B Kim, J Suh, YH Kim, JM Ahn, TJ Jun",
+      "venue": "Scientific Reports 16 (1), 2887, 2025",
+      "tag": "AI",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:UHK10RUVsp4C",
+      "citation_id": "-a2slUgAAAAJ:UHK10RUVsp4C",
+      "cited_by": 6
+    },
+    {
+      "year": 2025,
       "title": "Leveraging BERT for embedding ICD codes from large scale cardiovascular EMR data to understand patient diagnostic patterns",
       "authors": "M Kim, Y Kim, HJ Kang, H Seo, H Choi, JY Han, G Kee, S Ko, HJ Jung, ...",
       "venue": "BMC Medical Informatics and Decision Making 25 (1), 300, 2025",
@@ -216,23 +246,13 @@
     },
     {
       "year": 2025,
-      "title": "Multimodal machine learning for 5-year mortality prediction after percutaneous coronary intervention",
-      "authors": "B Kim, J Suh, YH Kim, JM Ahn, TJ Jun",
-      "venue": "Scientific Reports 16 (1), 2887, 2025",
-      "tag": "AI",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:UHK10RUVsp4C",
-      "citation_id": "-a2slUgAAAAJ:UHK10RUVsp4C",
-      "cited_by": 5
-    },
-    {
-      "year": 2025,
       "title": "Combined association of lipoprotein (a) and European Society of Cardiology Systematic COronary Risk Evaluation 2 (SCORE2) with 10-year major adverse cardiovascular events …",
       "authors": "K Kim, M Kim, J Han, TJ Jun, YH Kim",
       "venue": "European Heart Journal Open 5 (3), oeaf048, 2025",
       "tag": "Clinical",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:WqliGbK-hY8C",
       "citation_id": "-a2slUgAAAAJ:WqliGbK-hY8C",
-      "cited_by": 3
+      "cited_by": 4
     },
     {
       "year": 2025,
@@ -292,7 +312,7 @@
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:Y5dfb0dijaUC",
       "citation_id": "-a2slUgAAAAJ:Y5dfb0dijaUC",
-      "cited_by": 110
+      "cited_by": 112
     },
     {
       "year": 2024,
@@ -462,7 +482,7 @@
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:D_sINldO8mEC",
       "citation_id": "-a2slUgAAAAJ:D_sINldO8mEC",
-      "cited_by": 21
+      "cited_by": 23
     },
     {
       "year": 2023,
@@ -646,6 +666,16 @@
     },
     {
       "year": 2021,
+      "title": "Self–Training With Quantile Errors for Multivariate Missing Data Imputation for Regression Problems in Electronic Medical Records: Algorithm Development Study",
+      "authors": "H Gwon, I Ahn, Y Kim, HJ Kang, H Seo, HN Cho, H Choi, TJ Jun, YH Kim",
+      "venue": "JMIR Public Health and Surveillance 7 (10), e30824, 2021",
+      "tag": "Clinical",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:u9iWguZQMMsC",
+      "citation_id": "-a2slUgAAAAJ:u9iWguZQMMsC",
+      "cited_by": 10
+    },
+    {
+      "year": 2021,
       "title": "Smart inference for multidigit convolutional neural network based barcode decoding",
       "authors": "T Do, Y Tolcha, TJ Jun, D Kim",
       "venue": "2020 25th International Conference on Pattern Recognition (ICPR), 3019-3026, 2021",
@@ -653,16 +683,6 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:P5F9QuxV20EC",
       "citation_id": "-a2slUgAAAAJ:P5F9QuxV20EC",
       "cited_by": 10
-    },
-    {
-      "year": 2021,
-      "title": "Self–Training With Quantile Errors for Multivariate Missing Data Imputation for Regression Problems in Electronic Medical Records: Algorithm Development Study",
-      "authors": "H Gwon, I Ahn, Y Kim, HJ Kang, H Seo, HN Cho, H Choi, TJ Jun, YH Kim",
-      "venue": "JMIR Public Health and Surveillance 7 (10), e30824, 2021",
-      "tag": "Clinical",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:u9iWguZQMMsC",
-      "citation_id": "-a2slUgAAAAJ:u9iWguZQMMsC",
-      "cited_by": 9
     },
     {
       "year": 2020,
