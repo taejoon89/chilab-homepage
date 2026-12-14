@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07",
+ "updated_at": "2026-12-14",
  "count": 213,
  "items": [
   {
@@ -156,16 +156,16 @@
    "area": "Net",
    "tier": "S",
    "next": {
+    "start": "2027-12-06",
+    "end": "2027-12-09",
+    "place": "Rio de Janeiro, Brazil",
+    "link": "https://conferences.sigcomm.org/co-next/2027/#!/home"
+   },
+   "last": {
     "start": "2026-12-07",
     "end": "2026-12-10",
     "place": "Utrecht, The Netherlands",
     "link": "https://conferences.sigcomm.org/co-next/2026/#!/home"
-   },
-   "last": {
-    "start": "2025-12-02",
-    "end": "2025-12-04",
-    "place": "HKUST, Hong Kong",
-    "link": "https://conferences.sigcomm.org/co-next/2025/#!/home"
    }
   },
   {
@@ -725,17 +725,12 @@
    "field": "AI",
    "area": "ML",
    "tier": "S",
-   "next": {
+   "next": null,
+   "last": {
     "start": "2026-12-08",
     "end": "2026-12-11",
     "place": "Sydney, Australia; Atlanta, USA; Paris, France",
     "link": "https://neurips.cc/Conferences/2026"
-   },
-   "last": {
-    "start": "2025-12-03",
-    "end": "2025-12-05",
-    "place": "San Diego Convention Center, USA; Mexico City, Mexico",
-    "link": "https://neurips.cc/Conferences/2025"
    }
   },
   {
@@ -886,17 +881,12 @@
    "field": "CS",
    "area": "OS",
    "tier": "S",
-   "next": {
+   "next": null,
+   "last": {
     "start": "2026-12-09",
     "end": "2026-12-11",
     "place": "Yokohama, Japan",
     "link": "http://2026.rtss.org/"
-   },
-   "last": {
-    "start": "2025-12-03",
-    "end": "2025-12-05",
-    "place": "Boston, MA, USA",
-    "link": "http://2025.rtss.org/"
    }
   },
   {
@@ -1266,7 +1256,12 @@
    "field": "CS",
    "area": "CGI",
    "tier": "S",
-   "next": null,
+   "next": {
+    "start": "2027-11-07",
+    "end": "2027-11-12",
+    "place": "Chicago, Illinois, USA",
+    "link": "https://ieeevis.org/year/2027/welcome/"
+   },
    "last": {
     "start": "2026-11-10",
     "end": "2026-11-13",
@@ -1413,17 +1408,12 @@
    "field": "CS",
    "area": "Sec",
    "tier": "A",
-   "next": {
+   "next": null,
+   "last": {
     "start": "2026-12-07",
     "end": "2026-12-11",
     "place": "Los Angeles, California, USA",
     "link": "https://www.acsac.org/2026/"
-   },
-   "last": {
-    "start": "2025-12-10",
-    "end": "2025-12-12",
-    "place": "Honolulu, Hawaii, USA",
-    "link": "https://www.acsac.org/2025/"
    }
   },
   {
@@ -1478,17 +1468,12 @@
    "field": "CS",
    "area": "Sec",
    "tier": "A",
-   "next": {
+   "next": null,
+   "last": {
     "start": "2026-12-07",
     "end": "2026-12-11",
     "place": "Hong Kong, China",
     "link": "https://asiacrypt.iacr.org/2026/"
-   },
-   "last": {
-    "start": "2025-12-08",
-    "end": "2025-12-12",
-    "place": "Melbourne, Australia",
-    "link": "https://asiacrypt.iacr.org/2025/"
    }
   },
   {
@@ -2711,17 +2696,12 @@
    "field": "CS",
    "area": "Alg",
    "tier": "A",
-   "next": {
+   "next": null,
+   "last": {
     "start": "2026-12-07",
     "end": "2026-12-09",
     "place": "Hangzhou, China",
     "link": "https://www.algo-door.com/isaac2026/index.html"
-   },
-   "last": {
-    "start": "2025-12-08",
-    "end": "2025-12-10",
-    "place": "Tainan, Taiwan",
-    "link": "https://isaac2025.csie.ncku.edu.tw/"
    }
   },
   {
@@ -2872,8 +2852,8 @@
    "area": "OS",
    "tier": "A",
    "next": {
-    "start": "2027-06-21",
-    "end": "2027-06-25",
+    "start": "2027-06-22",
+    "end": "2027-06-24",
     "place": "Bellevue, Washington, USA",
     "link": "https://mlsys.org/"
    },
@@ -3487,7 +3467,12 @@
    "field": "AI",
    "area": "ML",
    "tier": "A",
-   "next": null,
+   "next": {
+    "start": "2027-08-17",
+    "end": "2027-08-19",
+    "place": "Toronto, Canada",
+    "link": "https://www.auai.org/uai2027/"
+   },
    "last": {
     "start": "2026-08-18",
     "end": "2026-08-20",
