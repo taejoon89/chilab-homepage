@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-19",
   "source": "google_scholar",
   "scholar_user_id": "-a2slUgAAAAJ",
-  "count": 74,
+  "count": 75,
   "items": [
     {
       "year": 2026,
@@ -36,6 +36,16 @@
     },
     {
       "year": 2026,
+      "title": "DDRL: Dyna-Based Discriminative Reinforcement Learning for Optimizing Sepsis Treatment Pathways in Offline Environments",
+      "authors": "D Kim, HD Park, JH Choi, TJ Jun, JW Huh, YJ Jung, JH Ahn, D Kim",
+      "venue": "IEEE Journal of Biomedical and Health Informatics, 2026",
+      "tag": "Other",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:7T2F9Uy0os0C",
+      "citation_id": "-a2slUgAAAAJ:7T2F9Uy0os0C",
+      "cited_by": 1
+    },
+    {
+      "year": 2026,
       "title": "Machine learning-based prediction of progression from idiopathic cytopenia of undetermined significance to myeloid malignancies",
       "authors": "H Park, JY Han, HS Park, Y Choi, JH Lee, JH Lee, KH Lee, YH Kim, ...",
       "venue": "Scientific Reports 16 (1), 2813, 2026",
@@ -43,6 +53,16 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:uLbwQdceFCQC",
       "citation_id": "-a2slUgAAAAJ:uLbwQdceFCQC",
       "cited_by": 1
+    },
+    {
+      "year": 2026,
+      "title": "Practical adversarial defense for LLMs via lightweight suffix optimization in resource-constrained environments",
+      "authors": "M Kim, JY Han, YH Kim, S Park, TJ Jun",
+      "venue": "Scientific Reports, 2026",
+      "tag": "Other",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:VLnqNzywnoUC",
+      "citation_id": "-a2slUgAAAAJ:VLnqNzywnoUC",
+      "cited_by": 0
     },
     {
       "year": 2026,
@@ -116,16 +136,6 @@
     },
     {
       "year": 2026,
-      "title": "DDRL: Dyna-Based Discriminative Reinforcement Learning for Optimizing Sepsis Treatment Pathways in Offline Environments",
-      "authors": "D Kim, HD Park, JH Choi, TJ Jun, JW Huh, YJ Jung, JH Ahn, D Kim",
-      "venue": "IEEE Journal of Biomedical and Health Informatics, 2026",
-      "tag": "Other",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:7T2F9Uy0os0C",
-      "citation_id": "-a2slUgAAAAJ:7T2F9Uy0os0C",
-      "cited_by": 0
-    },
-    {
-      "year": 2026,
       "title": "Association of lipoprotein (a) level and major adverse cardiovascular events in adult cancer survivors with atherosclerotic disease",
       "authors": "K Kim, M Kim, J Han, TJ Jun, YH Kim",
       "venue": "European Heart Journal‐Quality of Care and Clinical Outcomes, qcag045, 2026",
@@ -162,7 +172,7 @@
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:dQ2og3OwTAUC",
       "citation_id": "-a2slUgAAAAJ:dQ2og3OwTAUC",
-      "cited_by": 87
+      "cited_by": 89
     },
     {
       "year": 2025,
@@ -182,7 +192,7 @@
       "tag": "Security",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:JoZmwDi-zQgC",
       "citation_id": "-a2slUgAAAAJ:JoZmwDi-zQgC",
-      "cited_by": 32
+      "cited_by": 33
     },
     {
       "year": 2025,
@@ -312,7 +322,17 @@
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:Y5dfb0dijaUC",
       "citation_id": "-a2slUgAAAAJ:Y5dfb0dijaUC",
-      "cited_by": 112
+      "cited_by": 113
+    },
+    {
+      "year": 2024,
+      "title": "LDP-GAN: generative adversarial networks with local differential privacy for patient medical records synthesis",
+      "authors": "H Gwon, I Ahn, Y Kim, HJ Kang, H Seo, H Choi, HN Cho, M Kim, JY Han, ...",
+      "venue": "Computers in Biology and Medicine 168, 107738, 2024",
+      "tag": "Security",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:eJXPG6dFmWUC",
+      "citation_id": "-a2slUgAAAAJ:eJXPG6dFmWUC",
+      "cited_by": 33
     },
     {
       "year": 2024,
@@ -326,13 +346,13 @@
     },
     {
       "year": 2024,
-      "title": "LDP-GAN: generative adversarial networks with local differential privacy for patient medical records synthesis",
-      "authors": "H Gwon, I Ahn, Y Kim, HJ Kang, H Seo, H Choi, HN Cho, M Kim, JY Han, ...",
-      "venue": "Computers in Biology and Medicine 168, 107738, 2024",
-      "tag": "Security",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:eJXPG6dFmWUC",
-      "citation_id": "-a2slUgAAAAJ:eJXPG6dFmWUC",
-      "cited_by": 32
+      "title": "Explainable predictions of a machine learning model to forecast the postoperative length of stay for severe patients: machine learning model development and evaluation",
+      "authors": "HN Cho, I Ahn, H Gwon, HJ Kang, Y Kim, H Seo, H Choi, M Kim, J Han, ...",
+      "venue": "BMC Medical Informatics and Decision Making 24 (1), 350, 2024",
+      "tag": "AI",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:LPZeul_q3PIC",
+      "citation_id": "-a2slUgAAAAJ:LPZeul_q3PIC",
+      "cited_by": 23
     },
     {
       "year": 2024,
@@ -342,16 +362,6 @@
       "tag": "Clinical",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:WA5NYHcadZ8C",
       "citation_id": "-a2slUgAAAAJ:WA5NYHcadZ8C",
-      "cited_by": 23
-    },
-    {
-      "year": 2024,
-      "title": "Explainable predictions of a machine learning model to forecast the postoperative length of stay for severe patients: machine learning model development and evaluation",
-      "authors": "HN Cho, I Ahn, H Gwon, HJ Kang, Y Kim, H Seo, H Choi, M Kim, J Han, ...",
-      "venue": "BMC Medical Informatics and Decision Making 24 (1), 350, 2024",
-      "tag": "AI",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:LPZeul_q3PIC",
-      "citation_id": "-a2slUgAAAAJ:LPZeul_q3PIC",
       "cited_by": 22
     },
     {
@@ -372,7 +382,7 @@
       "tag": "Clinical",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:V3AGJWp-ZtQC",
       "citation_id": "-a2slUgAAAAJ:V3AGJWp-ZtQC",
-      "cited_by": 17
+      "cited_by": 18
     },
     {
       "year": 2024,
