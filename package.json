@@ -1,0 +1,14 @@
+{
+  "name": "chilab-homepage",
+  "private": true,
+  "description": "Build tooling for www.chilab.kr. The site itself is the generated index.html + app.js.",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "@babel/core": "7.26.0",
+    "@babel/preset-react": "7.25.9",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

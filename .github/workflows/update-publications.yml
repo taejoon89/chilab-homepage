@@ -25,11 +25,19 @@ jobs:
           SCHOLAR_USER_ID: ${{ vars.SCHOLAR_USER_ID || '-a2slUgAAAAJ' }}
         run: node scripts/fetch-scholar.mjs
 
+      # index.html carries the publication list as static text, so rebuild it.
+      # If the build fails, the data is still committed and the previous page stays up.
+      - name: Rebuild static page
+        continue-on-error: true
+        run: |
+          npm ci
+          npm run build
+
       - name: Commit if changed
         run: |
           git config user.name  "chilab-bot"
           git config user.email "bot@chilab.kr"
-          git add data/publications.json
+          git add data/publications.json index.html app.js
           if git diff --cached --quiet; then
             echo "No changes."
           else
