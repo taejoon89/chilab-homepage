@@ -704,7 +704,13 @@ function Conferences(){
   useEffect(()=>{
     fetch('data/conferences.json', { cache: 'no-cache' })
       .then(r=>r.json())
-      .then(d=>{ setItems(d.items || []); setUpdated(d.updated_at); setState('ready'); })
+      .then(d=>{
+        // The data is rebuilt weekly; an edition that has ended since then is no longer "next".
+        const t = new Date();
+        const today = `${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,'0')}-${String(t.getDate()).padStart(2,'0')}`;
+        const items = (d.items || []).map(c => (c.next && c.next.end < today) ? { ...c, last: c.next, next: null } : c);
+        setItems(items); setUpdated(d.updated_at); setState('ready');
+      })
       .catch(err=>{ console.error('Failed to load conferences.json', err); setState('error'); });
   },[]);
 
