@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-21",
   "source": "google_scholar",
   "scholar_user_id": "-a2slUgAAAAJ",
   "count": 75,
@@ -172,7 +172,7 @@
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:dQ2og3OwTAUC",
       "citation_id": "-a2slUgAAAAJ:dQ2og3OwTAUC",
-      "cited_by": 89
+      "cited_by": 91
     },
     {
       "year": 2025,
@@ -236,22 +236,22 @@
     },
     {
       "year": 2025,
-      "title": "Multimodal machine learning for 5-year mortality prediction after percutaneous coronary intervention",
-      "authors": "B Kim, J Suh, YH Kim, JM Ahn, TJ Jun",
-      "venue": "Scientific Reports 16 (1), 2887, 2025",
-      "tag": "AI",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:UHK10RUVsp4C",
-      "citation_id": "-a2slUgAAAAJ:UHK10RUVsp4C",
-      "cited_by": 6
-    },
-    {
-      "year": 2025,
       "title": "Leveraging BERT for embedding ICD codes from large scale cardiovascular EMR data to understand patient diagnostic patterns",
       "authors": "M Kim, Y Kim, HJ Kang, H Seo, H Choi, JY Han, G Kee, S Ko, HJ Jung, ...",
       "venue": "BMC Medical Informatics and Decision Making 25 (1), 300, 2025",
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:ye4kPcJQO24C",
       "citation_id": "-a2slUgAAAAJ:ye4kPcJQO24C",
+      "cited_by": 7
+    },
+    {
+      "year": 2025,
+      "title": "Multimodal machine learning for 5-year mortality prediction after percutaneous coronary intervention",
+      "authors": "B Kim, J Suh, YH Kim, JM Ahn, TJ Jun",
+      "venue": "Scientific Reports 16 (1), 2887, 2025",
+      "tag": "AI",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:UHK10RUVsp4C",
+      "citation_id": "-a2slUgAAAAJ:UHK10RUVsp4C",
       "cited_by": 6
     },
     {
@@ -352,7 +352,7 @@
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:LPZeul_q3PIC",
       "citation_id": "-a2slUgAAAAJ:LPZeul_q3PIC",
-      "cited_by": 23
+      "cited_by": 24
     },
     {
       "year": 2024,
@@ -362,7 +362,7 @@
       "tag": "Clinical",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:WA5NYHcadZ8C",
       "citation_id": "-a2slUgAAAAJ:WA5NYHcadZ8C",
-      "cited_by": 22
+      "cited_by": 23
     },
     {
       "year": 2024,
@@ -512,7 +512,7 @@
       "tag": "Clinical",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:p2g8aNsByqUC",
       "citation_id": "-a2slUgAAAAJ:p2g8aNsByqUC",
-      "cited_by": 8
+      "cited_by": 9
     },
     {
       "year": 2023,
@@ -702,7 +702,7 @@
       "tag": "AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-a2slUgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=-a2slUgAAAAJ:KxtntwgDAa4C",
       "citation_id": "-a2slUgAAAAJ:KxtntwgDAa4C",
-      "cited_by": 99
+      "cited_by": 100
     },
     {
       "year": 2020,
