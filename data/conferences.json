@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14",
+ "updated_at": "2026-12-21",
  "count": 213,
  "items": [
   {
@@ -1370,17 +1370,12 @@
    "field": "AI",
    "area": "CV",
    "tier": "A",
-   "next": {
+   "next": null,
+   "last": {
     "start": "2026-12-16",
     "end": "2026-12-18",
     "place": "Osaka, Japan",
     "link": "https://accv2026.org/"
-   },
-   "last": {
-    "start": "2024-12-10",
-    "end": "2024-12-12",
-    "place": "Hanoi, Vietnam",
-    "link": "https://minhhoai.net/accv24/index.html"
    }
   },
   {
@@ -1517,17 +1512,12 @@
    "field": "CS",
    "area": "DB",
    "tier": "A",
-   "next": {
+   "next": null,
+   "last": {
     "start": "2026-12-14",
     "end": "2026-12-17",
     "place": "Phoenix, Arizona, United State",
     "link": "https://bigdataieee.org/BigData2026/"
-   },
-   "last": {
-    "start": "2025-12-09",
-    "end": "2025-12-11",
-    "place": "Macau SAR, China",
-    "link": "https://conferences.cis.um.edu.mo/ieeebigdata2025/"
    }
   },
   {
@@ -2062,7 +2052,12 @@
    "field": "CS",
    "area": "Sec",
    "tier": "A",
-   "next": null,
+   "next": {
+    "start": "2027-09-13",
+    "end": "2027-09-15",
+    "place": "Vienna, Austria",
+    "link": "https://www.esorics2027.org/"
+   },
    "last": {
     "start": "2026-09-14",
     "end": "2026-09-16",
@@ -2833,16 +2828,16 @@
    "area": "OS",
    "tier": "A",
    "next": {
+    "start": "2027-12-13",
+    "end": "2027-12-17",
+    "place": "Kyoto, Japan",
+    "link": "https://middleware-conf.github.io/2027/"
+   },
+   "last": {
     "start": "2026-12-14",
     "end": "2026-12-18",
     "place": "Universitat Rovira i Virgili, Tarragona, Spain",
     "link": "https://middleware-conf.github.io/2026/"
-   },
-   "last": {
-    "start": "2025-12-17",
-    "end": "2025-12-19",
-    "place": "Vanderbilt University, Nashville, TN, USA",
-    "link": "https://middleware-conf.github.io/2025/"
    }
   },
   {
